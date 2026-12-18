@@ -35,11 +35,11 @@ No dia a dia, sou aquela profissional que as pessoas procuram quando precisam de
 - 🧠 **Racional e prática:** decido com base em lógica e dados.
 - 🔄 **Adapto o estilo ao contexto:** no trabalho com dados, ativo um modo mais analítico e cuidadoso, com mais precisão e organização.
 
-**Onde eu rendo mais:** metas visíveis, autonomia, desafios novos, contato direto com as áreas de negócio e espaço para propor ideias.
+**Onde eu rendo mais:** desafios, contato direto com as áreas de negócio e espaço para propor ideias.
 
-**Como trabalhar comigo:** seja direto. Me dê o objetivo e o prazo, e deixe o "como" comigo. Feedback franco é sempre bem-vindo, e reconhecimento pelas entregas me motiva.
+**Como trabalhar comigo:** Me dê o objetivo e o prazo, e deixe o "como" comigo. Gosto de autonomia, desafios e ambientes colaborativos. Trabalhar com pessoas, trocar ideias, construir soluções em conjunto e ver o impacto do meu trabalho me dá ainda mais energia. Feedback franco é sempre bem-vindo, e reconhecimento pelas entregas me motiva.
 
-**O que desenvolvo continuamente:** planejamento e atenção aos detalhes. Por isso documento meus processos (Notion, fluxos no FigJam) e transformo rotinas em automações, para ter consistência sem perder velocidade.
+**O que desenvolvo continuamente:** planejamento e atenção aos detalhes. Por isso documento meus processos (Notion, fluxos no FigJam) e transformo rotinas DO ZERO em automações, para ter consistência sem perder velocidade.
 
 ---
 
